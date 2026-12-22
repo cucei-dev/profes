@@ -1,0 +1,1 @@
+var e=null,t=null;async function n(e){let t=await fetch(e);if(!t.ok)throw Error(`No se pudo cargar ${e}: ${t.status}`);return await t.json()}function r(){return e||=n(`/data/resumen.json`)}function i(){return t||=n(`/data/dataset.json`)}export{r as n,i as t};
